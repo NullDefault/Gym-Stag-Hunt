@@ -1,11 +1,9 @@
-from abc import ABC
-
 from gym import Env
 
 from gym_stag_hunt.src.utils import print_matrix
 
 
-class AbstractMarkovStagHuntEnv(Env, ABC):
+class AbstractMarkovStagHuntEnv(Env):
     metadata = {"render.modes": ["human", "array"], "obs.types": ["image", "coords"]}
 
     def __init__(self, grid_size=(5, 5), obs_type="image", enable_multiagent=False):
